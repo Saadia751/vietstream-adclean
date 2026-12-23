@@ -26,3 +26,11 @@ https://vietstream-adclean.vietstream-adclean.workers.dev/nuvio-catalog/manifest
 npm test
 cd worker && npx wrangler deploy
 ```
+
+## Contributing
+
+Issues and pull requests are welcome. See `CONTRIBUTING.md`.
+
+## License
+
+MIT — see `LICENSE`.
