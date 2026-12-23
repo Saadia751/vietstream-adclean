@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a bug in VietStream AdClean
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do not include passwords, tokens, or
+        private manifest URLs with embedded credentials.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Play ...
+        3. See error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Nuvio PC
+        - Nuvio Android / Google TV
+        - Stremio
+        - Local addon
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+      placeholder: "e.g. 1.10.0"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or playlist sample
+      description: Paste relevant logs or a trimmed .m3u8 sample, with secrets removed.
+      render: text

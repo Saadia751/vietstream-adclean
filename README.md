@@ -1,6 +1,14 @@
 # VietStream AdClean — Addon Phim Việt 100% Cloud (Cloudflare Workers)
 
-Add-on Stremio/Nuvio **100% Cloud** (`v1.7.0`) tích hợp đa nguồn phim Việt & Hoạt Hình 3D 4K (**YanHH3D 4K**, **KKPhim**, **HHTQ.net 1080p**, **HHHTQ Archive MP4**, **Phim4K**) kèm bộ lọc xóa sạch **100% quảng cáo chèn trong playlist HLS (`.m3u8`)** chạy trên **Cloudflare Workers**:
+[![CI](https://github.com/acb9x/vietstream-adclean/actions/workflows/ci.yml/badge.svg)](https://github.com/acb9x/vietstream-adclean/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> **English summary:** VietStream AdClean is a Stremio/Nuvio addon running
+> 100% on Cloudflare Workers. It aggregates Vietnamese movie and 3D animation
+> sources and strips injected full-screen ads from HLS (`.m3u8`) playlists
+> without cutting the actual film segments.
+
+Add-on Stremio/Nuvio **100% Cloud** (`v1.10.0`) tích hợp đa nguồn phim Việt & Hoạt Hình 3D 4K (**YanHH3D 4K**, **KKPhim**, **HHTQ.net 1080p**, **HHHTQ Archive MP4**, **Phim4K**) kèm bộ lọc xóa sạch **100% quảng cáo chèn trong playlist HLS (`.m3u8`)** chạy trên **Cloudflare Workers**:
 
 - Hỗ trợ đầy đủ **`tt` (IMDb)**, **`tmdb:`** và **`kitsu:`**, khớp chuẩn phim bộ nhiều mùa (`Season 2, 3, 4+`) trực tiếp theo `tmdb.id + season` và `imdb.id`.
 - Định tuyến thông minh theo thể loại (`Animation` gọi thêm 3 nguồn 3D; phim người đóng bỏ qua nguồn hoạt hình) + **Cloudflare Edge Cache & KV Cache** tăng tốc mở phim.
@@ -20,11 +28,19 @@ https://vietstream-adclean.vietstream-adclean.workers.dev/manifest.json
 https://vietstream-adclean.vietstream-adclean.workers.dev/nuvio-catalog/manifest.json
 ```
 
-## Chạy test & Deploy lại Worker
+## Development
+
+Yêu cầu Node.js 20+.
 
 ```bash
+npm ci
 npm test
-cd worker && npx wrangler deploy
+```
+
+## Deploy lại Worker
+
+```bash
+npx wrangler deploy
 ```
 
 ## Contributing

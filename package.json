@@ -1,6 +1,6 @@
 {
   "name": "vietstream-adclean",
-  "version": "1.0.0",
+  "version": "1.10.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -16,5 +16,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/acb9x/vietstream-adclean.git"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
