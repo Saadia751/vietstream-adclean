@@ -10,5 +10,11 @@
   },
   "devDependencies": {
     "wrangler": "^4.169.1"
+  },
+  "license": "MIT",
+  "description": "Stremio/Nuvio addon for Vietnamese sources with HLS ad cleaning, running on Cloudflare Workers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acb9x/vietstream-adclean.git"
   }
 }
